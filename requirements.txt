@@ -1,0 +1,6 @@
+python-telegram-bot
+groq
+ddgs
+beautifulsoup4
+requests
+playwright==1.49.0
